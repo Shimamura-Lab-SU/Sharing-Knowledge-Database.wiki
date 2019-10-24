@@ -1,6 +1,7 @@
 # How to install Python
 
-ここでは Python と開発環境である PyCharm の導入方法を説明します．
+ここでは Python と開発環境である PyCharm の導入方法を説明します．  
+ついでにおすすめのモジュールを紹介しておきます．
 
 This repository explains how to install Python and development environment (PyCharm) in Windows PC.  
 This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
