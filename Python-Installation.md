@@ -11,6 +11,8 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 We introfuce installation by `pip`, it's not `Anaconda`.
 Please follow the below procedure.
 
+> **I strongly recommend to use pip instead of Anaconda !!**
+
 ## 1.  Python Installation
 
 Firstly, install Python.
@@ -68,7 +70,7 @@ you can increase the upper-bound of memory usage by
 -XX:ReservedCodeCacheSize=240m
 -XX:+UseCompressedOops
 ```
- > memory limit is as you like, but must be set to match your PC environment!
+ > Of cause, memory limit is as you like, but must be set to match your PC environment!
 
 ## 4.  Python Module Installation
 
