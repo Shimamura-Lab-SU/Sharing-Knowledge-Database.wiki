@@ -5,6 +5,8 @@
 
 # Contents
 
-- Python関連
+- [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
+
+- [貧乏グラムの使い方 + メモ](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Spectrogram-Viewer)
 
 
