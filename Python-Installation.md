@@ -83,7 +83,7 @@ pip install (***module name***) --upgrade
 ### [Fundamentals]
 
 - **pip**  
-  Save [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py), and run it in the same directory by
+  [How to Install] Save [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py), and run it in the same directory by
   ```
   python get-pip.py
   ```
