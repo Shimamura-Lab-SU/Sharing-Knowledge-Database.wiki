@@ -1,9 +1,9 @@
-# Welcome to Knowledge Database Wiki !
+# 島村研 知識データベースにようこそ！
 
 この Github Wiki は島村研究室内で知識を共有するためのものです．
 公開設定なので著作権侵害，機密情報漏洩等には十分に配慮して下さい．
 
-# Contents
+# コンテンツ
 
 ### ソフトウェア・研究 関連
 - [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
