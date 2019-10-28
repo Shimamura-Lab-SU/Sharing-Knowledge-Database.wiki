@@ -9,7 +9,8 @@
 - [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
 
 - [貧乏グラムの使い方 + メモ](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Spectrogram-Viewer)
+  工事中．
 
 ### システム管理者 関連
 
-- [停電時のメールサーバの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
+- [停電時のメールサーバの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/停電時のメールサーバの対応)
