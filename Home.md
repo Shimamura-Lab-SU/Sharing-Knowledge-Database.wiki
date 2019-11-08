@@ -8,16 +8,18 @@
 ### ソフトウェア・研究 関連
 - [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
 
-- [貧乏グラムの使い方 + メモ](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Spectrogram-Viewer)
+- [貧乏グラムの使い方 + メモ](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Spectrogram-Viewer)  
   工事中．
 
 
 
 ### 研究室運営関係
 
-- [オープンラボのやり方](https://github.com/Shimamura-Lab-SU/Honetoru)
+- [オープンラボのやり方](https://github.com/Shimamura-Lab-SU/Honetoru)  
   オープンラボでデモするHonetoruの使い方．
 
 ### システム管理者 関連
 
 - [停電時のメールサーバの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/停電時のメールサーバの対応)
+
+- [Shareフォルダにアクセスできないときの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Shareフォルダにアクセスできないとき)
