@@ -22,4 +22,4 @@
 
 - [停電時のメールサーバの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/停電時のメールサーバの対応)
 
-- [Shareフォルダにアクセスできないときの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Shareフォルダにアクセスできないとき)
+- [Shareフォルダにアクセスできないときの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Shareフォルダにアクセスできないときの対応)
