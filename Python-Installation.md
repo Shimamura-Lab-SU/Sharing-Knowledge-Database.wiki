@@ -82,10 +82,9 @@ pip install (***module name***) --upgrade
 
 ### [Fundamentals]
 
-- **pip**  
-  [How to Install] Save [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py), and run it in the same directory by
+Firstly, **Please update `pip`** in command prompt by the following command :
   ```
-  python get-pip.py
+  pip install pip --upgrade
   ```
 - **numpy**  
   many usable calculation functions
