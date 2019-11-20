@@ -6,7 +6,8 @@
 ## コンテンツ
 
 ### ソフトウェア・研究 関連
-- [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)
+- [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)  
+  Pythonのインストール方法と，開発環境Pycharmのインストール方法を載せています．
 
 - [貧乏グラムの使い方 + メモ](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Spectrogram-Viewer)  
   工事中．
