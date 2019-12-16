@@ -6,6 +6,12 @@
 ## コンテンツ
 
 ### ソフトウェア・研究 関連
+
+- [CUDAとCuDNNのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/CUDAとCuDNNのインストール法
+)  
+  CUDAとCuDNNのインストール方法を載せています．
+
+
 - [Pythonのインストール法](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Python-Installation)  
   Pythonのインストール方法と，開発環境Pycharmのインストール方法を載せています．
 
