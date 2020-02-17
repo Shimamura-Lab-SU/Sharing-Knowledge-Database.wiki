@@ -1,23 +1,34 @@
-# How to install Python
+# Pythonのインストール法
 
-ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法と環境構築法について説明します．
+ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法から環境構築，Pythonのインストール法について説明します．
 
-This repository explains how to install Python and development environment (PyCharm) in Windows PC. This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
+This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
 
-# Procedure of Installation
+# インストール手順
 
-ここでは Anaconda のインストール法を説明します．**pipインストール法は推奨しません．**
+以下の手順に従って，インストールと環境構築を行ってください．
 
-## 1.  Anaconda Installation
+   1. Anaconda のインストール
 
-  1. Download `Anaconda Installation file` for Python 3.7  
+   2. Anaconda による仮想環境の構築
+
+   3. PyCharm のインストール
+
+   ここでは**pipインストールは推奨しません．**
+
+## 1.  Anaconda のインストール
+
+  1. 以下のページから Anaconda のインストールファイルをダウンロードする．  
 [https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section).  
  
   <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/download_anaconda.png" width="500px">
   
-  2. Execute `.exe` file. Click and click "Next".
-
+  2. ファイルを実行する．`Next`を連打．**Pythonも自動でインストールされます．**
   <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_path.jpg" width="500px">
+
+## 2.  Anaconda による仮想環境の構築
+
+  1. Anaconda Prompt を実行する．
   
 ## 2.  PyCharm Installation
 
