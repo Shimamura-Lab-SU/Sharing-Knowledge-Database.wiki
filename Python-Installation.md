@@ -1,24 +1,19 @@
 # How to install Python
 
-ここでは Python と開発環境である PyCharm の導入方法を説明します．  
-ついでにおすすめの Python モジュールを紹介しておきます．
+ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法と環境構築法について説明します．
 
 This repository explains how to install Python and development environment (PyCharm) in Windows PC.  
 This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
 
 # Procedure of Installation
 
-We introfuce installation by `pip`, it's not `Anaconda`.
-Please follow the below procedure.
+ここでは Anaconda のインストール法を説明します．**pipインストール法は推奨しません．**
 
-> **I strongly recommend to use pip instead of Anaconda !!**
+## 1.  Anaconda Installation
 
-## 1.  Python Installation
-
-Firstly, install Python.
-
-  1. Download `.exe` of Python from [official site](https://www.python.org/downloads/windows/).  **Recommended version is Python 3.6 !**
-  If Windows 10, please click `Windows x86-64 executable installer` in that page.  
+  1. Download `Anaconda Installation EXE file` for Python 3.7  
+[https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section).  
+ 
   <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_page.jpg" width="500px">
   
   2. Execute downloaded `.exe` file.  
