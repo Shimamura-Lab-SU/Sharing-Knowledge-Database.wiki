@@ -2,8 +2,7 @@
 
 ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法と環境構築法について説明します．
 
-This repository explains how to install Python and development environment (PyCharm) in Windows PC.  
-This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
+This repository explains how to install Python and development environment (PyCharm) in Windows PC. This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
 
 # Procedure of Installation
 
