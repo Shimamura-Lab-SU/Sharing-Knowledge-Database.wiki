@@ -18,6 +18,9 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 
 ## 1.  Anaconda のインストール
 
+Anaconda とは，Pythonを含む様々な言語の開発環境を統合的に管理するためのツールです．
+まずは Anaconda をインストールしましょう．
+
   1. 以下のページから Anaconda のインストールファイルをダウンロードする．  
 [https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section).  
  
@@ -27,6 +30,13 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
   <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_path.jpg" width="500px">
 
 ## 2.  Anaconda による仮想環境の構築
+
+Python には様々なモジュール(C言語でいうライブラリ)が提供されています．
+必要なモジュールを自分のPCにインストールし，自分だけの**開発環境**を構築しましょう．
+
+Pythonのモジュールには，公式が提供する信頼性の高いものから個人が開発した信頼性の低いものまで様々あります．
+このため，たまにモジュール同士の相性が悪く，動作しない場合や，同じモジュールでも**バージョン間互換性のない**場合があったりします．
+開発物によっては異なる環境を構築したい
 
   1. Anaconda Prompt を実行する．
   
