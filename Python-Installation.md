@@ -16,7 +16,7 @@ This repository explains how to install Python and development environment (PyCh
   <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/download_anaconda.png" width="500px">
   
   2. Execute `.exe` file. Click and click "Next".
-  When wondow is opened, **Must turn on check box of `Add Python 3.X to Path`!** And click `Install Now`.  
+
   <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_path.jpg" width="500px">
   
 ## 2.  PyCharm Installation
