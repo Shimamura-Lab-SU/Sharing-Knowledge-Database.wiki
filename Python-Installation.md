@@ -27,18 +27,20 @@ Anaconda とは，Pythonを含む様々な言語の開発環境を統合的に�
   <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/download_anaconda.png" width="500px">
   
   2. ファイルを実行する．`Next`を連打．**Pythonも自動でインストールされます．**
-  <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_path.jpg" width="500px">
 
 ## 2.  Anaconda による仮想環境の構築
 
-Python には様々なモジュール(C言語でいうライブラリ)が提供されています．
-必要なモジュールを自分のPCにインストールし，自分だけの**開発環境**を構築しましょう．
+Python には様々なモジュール(C言語でいうライブラリ)がフリーで提供されています．
+必要なモジュールを自分のPCにインストールし，自分だけの開発環境を構築しましょう．
 
 Pythonのモジュールには，公式が提供する信頼性の高いものから個人が開発した信頼性の低いものまで様々あります．
-このため，たまにモジュール同士の相性が悪く，動作しない場合や，同じモジュールでも**バージョン間互換性のない**場合があったりします．
-開発物によっては異なる環境を構築したい
+このため，たまに**モジュール同士の相性が悪く，動作しない**場合や，同じモジュールでも**バージョン間で互換性のない**場合があります．
+ですので，開発物によって異なる環境を構築したい状況があります．
+ここでは，開発環境を複数用意するために便利な**仮想環境**を構築しましょう．
 
-  1. Anaconda Prompt を実行する．
+  1. Anaconda Prompt を実行する．Windowsの検索窓で「Anaconda」と入力し，`Anaconda Prompt` をクリックして実行する．
+
+  2. 
   
 ## 2.  PyCharm Installation
 
