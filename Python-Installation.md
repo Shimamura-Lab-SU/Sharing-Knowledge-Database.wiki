@@ -11,18 +11,16 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 
 ## 1.  Anaconda Installation
 
-  1. Download `Anaconda Installation EXE file` for Python 3.7  
+  1. Download `Anaconda Installation file` for Python 3.7  
 [https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section).  
  
-  <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_page.jpg" width="500px">
+  <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/download_anaconda.png" width="500px">
   
-  2. Execute downloaded `.exe` file.  
+  2. Execute `.exe` file. Click and click "Next".
   When wondow is opened, **Must turn on check box of `Add Python 3.X to Path`!** And click `Install Now`.  
   <img src="https://github.com/Shimamura-Lab-SU/How-to-setting-Python/blob/master/python_path.jpg" width="500px">
   
 ## 2.  PyCharm Installation
-
-Next, install PyCharm that is an strong development environment.
 
   1.  Donload **Community version of Pycharm** from [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows). 
   
