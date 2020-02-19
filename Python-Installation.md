@@ -12,6 +12,8 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 
    2. Anaconda による仮想環境の構築
 
+   3. 仮想環境のアクティベートとPythonモジュールのインストール
+
    3. PyCharm のインストール
 
    ここでは**pipインストールは推奨しません．**
@@ -19,7 +21,7 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 ## 1.  Anaconda のインストール
 
 Anaconda とは，Pythonを含む様々な言語の開発環境を統合的に管理するためのツールです．
-まずは Anaconda をインストールしましょう．
+まずは以下の手順で Anaconda をインストールしましょう．
 
   1. 以下のページから Anaconda のインストールファイルをダウンロードする．  
 [https://www.anaconda.com/distribution/#download-section](https://www.anaconda.com/distribution/#download-section).  
@@ -34,7 +36,8 @@ Python には様々なモジュール(C言語でいうライブラリ)がフリ�
 必要なモジュールを自分のPCにインストールし，自分だけの開発環境を構築しましょう．
 
 Pythonのモジュールには，公式が提供する信頼性の高いものから個人が開発した信頼性の低いものまで様々あります．
-このため，たまに**モジュール同士の相性が悪く，動作しない**場合や，同じモジュールでも**バージョン間で互換性のない**場合があります．
+このため，モジュールによっては**他のモジュールとの相性が悪く，動作しない**場合や，同じモジュールでも**バージョン間で互換性のない**場合があります．
+（そして経験上，Pythonを使う上で発生する問題の半分が，これに起因します．）
 ですので，開発物によって異なる環境を構築したい状況があります．
 ここでは，開発環境を複数用意するために便利な**仮想環境**を構築しましょう．
 
@@ -49,17 +52,63 @@ Pythonのモジュールには，公式が提供する信頼性の高いもの�
   3. リスト内から Python 3.7.X がインストールされていることを確認する．
 
   ```
+  ...
   python                    3.7.4                h5263a28_0 
+  ...
   ```
 
-  4. 仮想環境を作成する．以下のコマンドを実行する．(環境名)は任意に決定する．
+  4. 仮想環境を作成する．以下のコマンドを実行する．(環境名)は任意に決定する．作成するディレクトリがよければ`y`を入力する．
 
    ```
    $ conda create -n 環境名
-   ```
+   ```  
+   <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/env_create.png" width="500px">
 
-  5. 
-  
+  5. 以下のコマンドを実行して仮想環境を確認する．先程作成した環境名がリストにあるはず．
+
+   ```
+   $ conda info -e
+   ```  
+
+## 3.  仮想環境のアクティベートとPythonモジュールのインストール
+
+Python モジュールのインストールには，基本的に **`pip`を使わずに** `conda`を使います．
+モジュールのインストール先は，`pip`と`conda`で異なるので，うかつに`pip`は使わないよう注意しましょう．
+
+仮想環境での作業では，まずはじめにその仮想環境をアクティベートする必要があることを覚えておきましょう．
+仮想環境をアクティベートしない状態では，**仮想でない環境 = (base)** がアクティベートされています．
+
+   1. 以下のコマンドで仮想環境をアクティベートする．実行環境が(base)から(環境名)になることを確認する．
+
+   ```
+   $ conda activate 環境名
+   ```  
+   <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/env_activate.png" width="500px">  
+
+次に，Pythonパッケージをインストールしましょう．
+まずは`Python`自体をインストールして，インストールコマンドの使い方を覚えましょう．
+
+   2. 以下のコマンドで`Python`をインストールする．`=3.7.4`はモジュールのバージョンを指定するオプション．
+   ```
+   $ conda install python=3.7.4
+   ```  
+以降のPython演習で使用するパッケージもインストールしましょう．
+使用したいパッケージが多くある場合，いちいちインストールコマンドを打ち込むことは煩雑です．
+そこでここでは，`requirement.txt`を使用したインストールを覚えましょう．
+以下の`requirement.txt`をダウンロードして，仮想環境のディレクトリに入れてください．
+仮想環境のディレクトリは，コマンド`conda info -e`で確認できます．仮想環境内では`base`が自身のディレクトリになります．
+
+- 必要パッケージ一覧  
+  [requirement.txt]()
+
+このファイルにはインストールすべきパッケージが一覧で保存されています．
+（ただし，インストールすべきパッケージは開発したいアプリによって変わることに留意してください．あくまで演習用のパッケージです．）
+
+   2. 以下のコマンドで`requirement.txt`のパッケージをインストールする．**ここで止まってまーす！**
+   ```
+   $ conda install python=3.7.4
+   ```  
+
 ## 2.  PyCharm Installation
 
   1.  Donload **Community version of Pycharm** from [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows). 
