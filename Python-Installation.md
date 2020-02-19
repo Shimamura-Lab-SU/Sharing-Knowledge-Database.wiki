@@ -1,6 +1,7 @@
 # Pythonのインストール法
 
 ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法から環境構築，Pythonのインストール法について説明します．
+
 Pythonは短いコードで強力かつ高度な処理のできる優れた言語ですが，一方で **環境構築がいろいろな意味で難しい** ところが欠点です．
 以下の説明をよく読んで，**自己流でインストールしないよう**，十分に留意してください．
 
@@ -61,7 +62,7 @@ Pythonのモジュールには，公式が提供する信頼性の高いもの�
   ...
   ```
 
-  4. 仮想環境を作成する．以下のコマンドを実行する．(環境名)は任意に決定する．作成するディレクトリがよければ`y`を入力する．
+  4. 仮想環境を作成する．以下のコマンドを実行する．(環境名)は任意に決定できるが，今回は`test`とする．作成するディレクトリがよければ`y`を入力する．
 
    ```
    $ conda create -n 環境名
@@ -82,7 +83,7 @@ Python モジュールのインストールには，基本的に **`pip`を使�
 仮想環境での作業では，まずはじめにその仮想環境をアクティベートする必要があることを覚えておきましょう．
 仮想環境をアクティベートしない状態では，**仮想でない環境 = (base)** がアクティベートされています．
 
-   1. 以下のコマンドで仮想環境をアクティベートする．実行環境が(base)から(環境名)になることを確認する．
+   1. 以下のコマンドで仮想環境をアクティベートする．環境名には`test`と入力する．実行環境が(base)から(環境名)になることを確認する．
 
    ```
    $ conda activate 環境名
@@ -108,9 +109,15 @@ Python モジュールのインストールには，基本的に **`pip`を使�
 このファイルにはインストールすべきパッケージが一覧で保存されています．
 （ただし，インストールすべきパッケージは開発したいアプリによって変わることに留意してください．あくまで演習用のパッケージです．）
 
-   2. 以下のコマンドで`requirement.txt`のパッケージをインストールする．**ここで止まってまーす！**
+   2. 以下のコマンドで`requirement.txt`のパッケージをインストールする．今回は２つ目のコマンドから新たな環境`practice`を生成する． 
+
+[ 既存の仮想環境に追加 ]  
    ```
-   $ conda install python=3.7.4
+$ conda install --name 環境名 --file requirement.txt
+   ```
+   [ 新しく仮想環境を構築 ]  
+   ```
+   $ conda create -n 環境名 --file requirement.txt
    ```  
 
 ## 4.  PyCharm のインストール
@@ -157,41 +164,3 @@ you can increase the upper-bound of memory usage by
 -XX:+UseCompressedOops
 ```
  > Of cause, memory limit is as you like, but must be set to match your PC environment!
-
-## 4.  Python Module Installation
-
-The following modules are my recommendations to install.
-Basically, you can install & update them by command prompt. Please command 
-```
-pip install (***module name***) --upgrade 
-```
-
-### [Fundamentals]
-
-Firstly, **Please update `pip`** in command prompt by the following command :
-  ```
-  pip install pip --upgrade
-  ```
-- **numpy**  
-  many usable calculation functions
-- **scipy**  
-  file loader, writer, signal processing tools
-- **scikit-learn**  
-  powerful machine learning tools
-- **matplotlib**  
-  graph tools
-- **numba**  
-   for @jit compile
-
-
-### [Audio]
-
-- **soundfile**  
-  wav IO tools
-
-- **pyaudio**  
-  real-time audio processor
-
-### [Image]
-- **Pillow**  
-  image IO tools
