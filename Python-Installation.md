@@ -1,6 +1,8 @@
 # Pythonのインストール法
 
 ここでは Python 関連モジュール管理ソフト **Anaconda** のインストール法から環境構築，Pythonのインストール法について説明します．
+Pythonは短いコードで強力かつ高度な処理のできる優れた言語ですが，一方で **環境構築がいろいろな意味で難しい** ところが欠点です．
+以下の説明をよく読んで，**自己流でインストールしないよう**，十分に留意してください．
 
 This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.saitama-u.ac.jp)**.
 
