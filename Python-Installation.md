@@ -14,7 +14,9 @@ This is for **Sharing Knowledge in [Shimamura Laboratory](http://www.sie.ics.sai
 
    3. 仮想環境のアクティベートとPythonモジュールのインストール
 
-   3. PyCharm のインストール
+   4. PyCharm のインストール
+
+   5. PyCharm の設定
 
    ここでは**pipインストールは推奨しません．**
 
@@ -109,13 +111,13 @@ Python モジュールのインストールには，基本的に **`pip`を使�
    $ conda install python=3.7.4
    ```  
 
-## 2.  PyCharm Installation
+## 4.  PyCharm のインストール
 
   1.  Donload **Community version of Pycharm** from [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows). 
   
   2. Execute it and click `Next`.
   
-## 3.  PyCharm Setting
+## 5.  PyCharm の設定
 
    The following is almost the same as [here](https://akiyoko.hatenablog.jp/entry/2017/03/10/082912).
 
