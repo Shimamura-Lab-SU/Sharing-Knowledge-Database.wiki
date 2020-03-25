@@ -13,3 +13,5 @@
 ### 4. "次のIPアドレスを使う"，"次のDNSサーバーのアドレスを使う"を選択し，IPアドレス表を参考に項目を埋める
 <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/sys_ad/fig_5.png" width="500px">
 
+## IPアドレス表
+- [IPアドレス表](\\PERIDOT\Shimamura_share\Laboratory\LabData\sys_ad)
