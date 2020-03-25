@@ -14,4 +14,4 @@
 <img src="https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/sys_ad/fig_5.png" width="500px">
 
 ## IPアドレス表
-- [IPアドレス表](http;//133.38.201.234/Shimamura_share/Laboratory/LabData/sys_ad)
+- [IPアドレス表](http://133.38.201.234/Shimamura_share/Laboratory/LabData/sys_ad)
