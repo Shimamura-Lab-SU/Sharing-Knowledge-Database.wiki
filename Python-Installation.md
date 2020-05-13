@@ -104,7 +104,7 @@ Python モジュールのインストールには，基本的に **`pip`を使�
 仮想環境のディレクトリは，コマンド`conda info -e`で確認できます．仮想環境内では`base`が自身のディレクトリになります．
 
 - 必要パッケージ一覧  
-  [requirement.txt]()
+  [requirement.txt](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/python_exercise/00_setting/requirement.txt)
 
 このファイルにはインストールすべきパッケージが一覧で保存されています．
 （ただし，インストールすべきパッケージは開発したいアプリによって変わることに留意してください．あくまで演習用のパッケージです．）
