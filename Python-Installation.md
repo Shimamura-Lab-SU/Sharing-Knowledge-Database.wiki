@@ -120,6 +120,20 @@ $ conda install --name 環境名 --file requirement.txt
    $ conda create -n 環境名 --file requirement.txt
    ```  
 
+condaで提供されていないパッケージをインストールするには，pipインストールを使う必要があります．
+ここでは`soundfile`パッケージをインストールしてみましょう．
+まずはパッケージを入れる仮想環境をアクティブにします．
+
+   ```
+   $ conda activate 環境名
+   ```  
+
+次に`pip install パッケージ名`でインストールします．
+
+   ```
+   $ pip install soundfile
+   ```  
+
 ## 4.  PyCharm のインストール
 
   1.  Donload **Community version of Pycharm** from [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows). 
