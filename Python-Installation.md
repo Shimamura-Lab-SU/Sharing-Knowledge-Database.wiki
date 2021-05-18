@@ -132,9 +132,9 @@ $ conda install --name 環境名 --file requirement.txt
 
 ### 1. Memory Release Indicator
  To enable to release memory usage, show memory indicator.  
-From `[File]` > `[Settings]` > `[Appearance & Behavior]` > `[Appearance]` , turn on `Show memory indicator`.    
-<img src="https://cdn-ak.f.st-hatena.com/images/fotolife/a/akiyoko/20170310/20170310003158.png" width="700px">  
-@akiyoko blog : PyCharm のオレオレ最強設定
+From `[View]` > `[Appearance]` > `[Status Bar Widgets]` > `[Memory Indicator]` , check `Memory Indicator`.    
+<img src="https://camo.qiitausercontent.com/f0cff3a4f8c8d596422bb5c38f9629427a685068/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e61702d6e6f727468656173742d312e616d617a6f6e6177732e636f6d2f302f3136303832392f32633364383961342d353537642d613466632d346231652d3536646266643264383535302e706e67" width="680px">  
+@【IntelliJ IDEA】メモリ使用率を画面上に表示させる方法
 
 Then you can **release memory by clicking memory indicator** on the lower right corner like this.  
 <img src="https://cdn-ak.f.st-hatena.com/images/fotolife/a/akiyoko/20170310/20170310003752.png" width="300px">  
