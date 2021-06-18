@@ -23,11 +23,3 @@
 
 - [オープンラボのやり方](https://github.com/Shimamura-Lab-SU/Honetoru)  
   オープンラボでデモするHonetoruの使い方．
-
-### システム管理者 関連
-
-- [停電時のメールサーバの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/停電時のメールサーバの対応)
-
-- [Shareフォルダにアクセスできないときの対応](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/Shareフォルダにアクセスできないときの対応)
-
-- [IPアドレス設定関連](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/wiki/IPアドレス設定関連)
