@@ -102,6 +102,7 @@ Python モジュールのインストールには，基本的に **`pip`を使�
 そこでここでは，`requirement.txt`を使用したインストールを覚えましょう．
 以下の`requirement.txt`をダウンロードして，仮想環境のディレクトリに入れてください．
 仮想環境のディレクトリは，コマンド`conda info -e`で確認できます．仮想環境内では`base`が自身のディレクトリになります．
+(ダウンロードするには，'requirement.txt'のページから`raw`ボタンを押した後，中身をメモ帳にコピー&ペーストして保存します．)
 
 - 必要パッケージ一覧  
   [requirement.txt](https://github.com/Shimamura-Lab-SU/Sharing-Knowledge-Database/blob/master/python_exercise/00_setting/requirement.txt)
