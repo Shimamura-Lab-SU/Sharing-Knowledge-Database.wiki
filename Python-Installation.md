@@ -129,7 +129,13 @@ condaで提供されていないパッケージをインストールするには
    $ conda activate 環境名
    ```  
 
-次に`pip install パッケージ名`でインストールします．
+次に`pip`をインストールします．
+
+   ```
+   $ conda install pip
+   ```  
+
+最後に，`pip install パッケージ名`で'soundfile'パッケージをインストールします．
 
    ```
    $ pip install soundfile
